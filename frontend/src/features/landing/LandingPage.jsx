@@ -2,6 +2,7 @@ import HeroSection from "./components/HeroSection";
 import FeaturesSection from "./components/FeaturesSection";
 import HowItWorksSection from "./components/HowItWorksSection";
 import CategoriesSection from "./components/CategoriesSection";
+import CtaSection from "./components/CtaSection";
 
 function LandingPage() {
   return (
@@ -10,6 +11,7 @@ function LandingPage() {
       <FeaturesSection />
       <HowItWorksSection />
       <CategoriesSection />
+      <CtaSection />
     </>
   );
 }

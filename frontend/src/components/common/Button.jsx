@@ -6,6 +6,8 @@ const baseStyle =
 const VARIANTS = {
   primary: "bg-brand-600 text-white hover:bg-brand-700",
   outline: "border border-brand-600 text-brand-700 hover:bg-brand-50",
+  light: "bg-white text-brand-700 hover:bg-brand-50",
+  outlineLight: "border border-white text-white hover:bg-brand-600",
 };
 
 function Button({ to, variant = "primary", className = "", children, ...props }) {
