@@ -1,5 +1,5 @@
-import { Link } from "react-router-dom";
 import AuthCard from "./components/AuthCard";
+import AuthFooterLink from "./components/AuthFooterLink";
 import Input from "../../components/common/Input";
 import Button from "../../components/common/Button";
 import useForm from "../../hooks/useForm";
@@ -24,15 +24,11 @@ function LoginPage() {
       title="Welcome back"
       subtitle="Log in to classify waste and manage your listings."
       footer={
-        <>
-          Don't have an account?{" "}
-          <Link
-            to={ROUTES.register}
-            className="font-semibold text-brand-700 hover:underline"
-          >
-            Register
-          </Link>
-        </>
+        <AuthFooterLink
+          text="Don't have an account?"
+          to={ROUTES.register}
+          linkLabel="Register"
+        />
       }
     >
       <form onSubmit={handleSubmit(onValid)} noValidate className="space-y-4">

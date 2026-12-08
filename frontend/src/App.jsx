@@ -3,6 +3,7 @@ import Navbar from "./components/layout/Navbar";
 import Footer from "./components/layout/footer/Footer";
 import LandingPage from "./features/landing/LandingPage";
 import LoginPage from "./features/auth/LoginPage";
+import RegisterPage from "./features/auth/RegisterPage";
 import { ROUTES } from "./constants/routes";
 
 function App() {
@@ -13,6 +14,7 @@ function App() {
         <Routes>
           <Route path={ROUTES.home} element={<LandingPage />} />
           <Route path={ROUTES.login} element={<LoginPage />} />
+          <Route path={ROUTES.register} element={<RegisterPage />} />
         </Routes>
       </main>
       <Footer />
