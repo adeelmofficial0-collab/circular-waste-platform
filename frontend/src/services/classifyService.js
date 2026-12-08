@@ -1,8 +1,7 @@
 import { WASTE_CATEGORIES } from "../constants/wasteCategories";
+import { wait } from "../utils/wait";
 
 const MOCK_DELAY_MS = 1500;
-
-const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
 const getRandomItem = (items) =>
   items[Math.floor(Math.random() * items.length)];
