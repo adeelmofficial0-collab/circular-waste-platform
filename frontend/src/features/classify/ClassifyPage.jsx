@@ -1,5 +1,6 @@
 import { useState } from "react";
 import ImageUploader from "./components/ImageUploader";
+import ClassificationResult from "./components/ClassificationResult";
 import Button from "../../components/common/Button";
 import SectionHeading from "../../components/common/SectionHeading";
 import useImagePreview from "../../hooks/useImagePreview";
@@ -50,12 +51,7 @@ function ClassifyPage() {
           {isLoading ? "Classifying..." : "Classify"}
         </Button>
 
-        {result && (
-          <p className="mt-6 rounded-xl bg-white p-4 text-center text-gray-700 shadow-sm">
-            Result (demo): <strong>{result.category}</strong> (
-            {Math.round(result.confidence * 100)}%)
-          </p>
-        )}
+        {result && <ClassificationResult result={result} />}
       </div>
     </div>
   );

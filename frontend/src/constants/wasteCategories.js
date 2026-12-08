@@ -26,3 +26,5 @@ export const WASTE_CATEGORIES = [
   { id: "textile", label: "Textile", icon: Shirt },
   { id: "general", label: "General Trash", icon: Trash2 },
 ];
+export const getCategoryById = (id) =>
+  WASTE_CATEGORIES.find((category) => category.id === id);
