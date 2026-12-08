@@ -1,3 +1,4 @@
+import { IMAGE_UPLOAD } from "../constants/imageUpload";
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const PHONE_REGEX = /^\+?[\d\s-]{10,15}$/;
 
@@ -48,3 +49,12 @@ export const validateRegisterForm = ({
     password: validatePassword(password),
     confirmPassword: validateConfirmPassword(password, confirmPassword),
   });
+  export const validateImageFile = (file) => {
+  if (!IMAGE_UPLOAD.acceptedTypes.includes(file.type)) {
+    return "Please upload a JPG, PNG or WebP image";
+  }
+  if (file.size > IMAGE_UPLOAD.maxSizeMB * 1024 * 1024) {
+    return `Image must be smaller than ${IMAGE_UPLOAD.maxSizeMB} MB`;
+  }
+  return "";
+};

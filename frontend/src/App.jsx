@@ -4,6 +4,7 @@ import Footer from "./components/layout/footer/Footer";
 import LandingPage from "./features/landing/LandingPage";
 import LoginPage from "./features/auth/LoginPage";
 import RegisterPage from "./features/auth/RegisterPage";
+import ClassifyPage from "./features/classify/ClassifyPage";
 import { ROUTES } from "./constants/routes";
 
 function App() {
@@ -15,6 +16,7 @@ function App() {
           <Route path={ROUTES.home} element={<LandingPage />} />
           <Route path={ROUTES.login} element={<LoginPage />} />
           <Route path={ROUTES.register} element={<RegisterPage />} />
+          <Route path={ROUTES.classify} element={<ClassifyPage />} />
         </Routes>
       </main>
       <Footer />
